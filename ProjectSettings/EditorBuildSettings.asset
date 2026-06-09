@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Cones.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/Pegadas.unity
+    guid: 4615a5380b08e4d43bbf9b7c28eba2d9
+  - enabled: 0
+    path: "Assets/Scenes/Inicia\xE7\xE3o.unity"
+    guid: 5e7ce7b12fa208344bf5ae51a29a952f
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 30c4c37d9c63782458431df32de082f9, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: cbf7c4d211856584c9b01e9ceb8c4dc1, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 8a3df5d9f612e5d42addc44c6749c633, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: cb0ff57fe4f7ad94f95da058ddd34851, type: 2}
+  m_UseUCBPForAssetBundles: 0
